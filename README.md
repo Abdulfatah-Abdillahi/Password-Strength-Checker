@@ -83,12 +83,6 @@ Passwords that are under 8 characters or found in a breach are always rated Very
 
 The password never leaves your computer. The program hashes it with SHA-1 and sends only the first 5 characters of the hash. Have I Been Pwned returns every breached hash starting with those characters, and the program looks for a match locally. This technique is called k-anonymity.
 
-## Tests
-
-```bash
-python -m unittest -v
-```
-
 ## Limitations
 
 - The built-in list has only about 100 common passwords. Use `--wordlist` for broader coverage.
