@@ -21,8 +21,8 @@ Many checkers only count character types, so `Password123!` passes. This one loo
 Requires Python 3.10 or later.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/password-strength-checker.git
-cd password-strength-checker
+git clone https://github.com/Abdulfatah-Abdillahi/Password-Strength-Checker.git
+cd Password-Strength-Checker
 python password_checker.py
 ```
 
